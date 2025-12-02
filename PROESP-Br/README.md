@@ -1,6 +1,5 @@
 # Relatório de Justificativa: Otimização de Interface para Avaliação PROESP-Br
 
-![PROESP-Br Logo](https://via.placeholder.com/150x50?text=PROESP-Br) <!-- Placeholder para logo; substitua por imagem real se disponível -->
 
 ## Visão Geral
 
@@ -39,8 +38,8 @@ Os dados são salvos temporariamente no localStorage do navegador. Para reinicia
 - **Autor 1: [Ana Vitória Chaves Pereira]**: Responsável pelo design de interface, implementação de validações e justificativa de IHM.
 - **Autor 2: [Iury de Oliveira]**: Professor e orientador.
 
-Contato: [seu.email@example.com]  
-Instituição: [Nome da Universidade ou Curso]  
+Contato: [ana.pereira15@estudante.ifto.edu.br]  
+Instituição: [IFTO - Campus Araguaina]  
 Data: Dezembro 2025
 
 ## Licença
