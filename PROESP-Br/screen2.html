@@ -1,0 +1,58 @@
+<!-- step2.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação PROESP-Br - Etapa 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Avaliação Física PROESP-Br</h1>
+            
+        </header>
+
+        <form id="step2Form">
+            <fieldset class="grupo-dados">
+                <legend>2. Antropometria</legend>
+
+                <div class="input-group">
+                    <label for="peso">Massa Corporal (Peso) (kg)</label>
+                    <input type="number" id="peso" step="0.1" min="0" placeholder="Ex: 50.5" required>
+                    <span class="feedback-msg" id="msg-peso"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="altura">Estatura (Altura) (cm)</label>
+                    <input type="number" id="altura" step="0.1" min="0" placeholder="Ex: 150.0" required>
+                    <span class="feedback-msg" id="msg-altura"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="envergadura">Envergadura (cm)</label>
+                    <input type="number" id="envergadura" step="0.1" min="0" placeholder="Ex: 152.5" required>
+                    <span class="feedback-msg" id="msg-envergadura"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="imc">IMC (kg/m²)</label>
+                    <input type="text" id="imc" readonly>
+                </div>
+
+                <div id="feedback-imc" class="feedback-card hidden"></div>
+            </fieldset>
+
+            <div class="actions">
+                <button type="button" id="prevBtn" class="btn-terciario">Voltar</button>
+                <button type="submit" class="btn-primario">Próximo</button>
+            </div>
+        </form>
+
+        <div id="feedback-global" class="feedback-card hidden"></div>
+    </div>
+
+    <script src="scripts/step2.js"></script>
+</body>
+</html>

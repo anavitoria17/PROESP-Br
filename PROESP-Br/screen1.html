@@ -1,0 +1,77 @@
+<!-- step1.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação PROESP-Br - Etapa 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Avaliação Física PROESP-Br</h1>
+            
+        </header>
+
+        <form id="step1Form">
+            <fieldset class="grupo-dados">
+                <legend>1. Identificação e Triagem</legend>
+
+                <div class="input-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Ex: Maria Silva" required>
+                    <span class="feedback-msg" id="msg-nome"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="dataNascimento">Data de Nascimento</label>
+                    <input type="date" id="dataNascimento" required>
+                    <span class="feedback-msg" id="msg-dataNascimento"></span>
+                </div>
+
+                <div class="input-group">
+                    <label>Sexo Biológico</label>
+                    <div>
+                        <input type="radio" id="masculino" name="sexo" value="masculino">
+                        <label for="masculino">Masculino</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="feminino" name="sexo" value="feminino">
+                        <label for="feminino">Feminino</label>
+                    </div>
+                    <span class="feedback-msg" id="msg-sexo"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="escola">Nome da Escola/Turma</label>
+                    <input type="text" id="escola" placeholder="Ex: Escola XYZ / Turma A" required>
+                    <span class="feedback-msg" id="msg-escola"></span>
+                </div>
+
+                <div class="input-group">
+                    <label>PAR-Q Simplificado: Sente dor no peito ao se exercitar?</label>
+                    <div>
+                        <input type="radio" id="parq-sim" name="parq" value="sim">
+                        <label for="parq-sim">Sim</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="parq-nao" name="parq" value="nao">
+                        <label for="parq-nao">Não</label>
+                    </div>
+                    <span class="feedback-msg" id="msg-parq"></span>
+                    <div id="feedback-triagem" class="feedback-card hidden"></div>
+                </div>
+            </fieldset>
+
+            <div class="actions">
+                <button type="submit" class="btn-primario">Próximo</button>
+            </div>
+        </form>
+
+        <div id="feedback-global" class="feedback-card hidden"></div>
+    </div>
+
+    <script src="scripts/step1.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!-- step3.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação PROESP-Br - Etapa 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Avaliação Física PROESP-Br</h1>
+            <p>Etapa 3: Testes Motores</p>
+        </header>
+
+        <form id="step3Form">
+            <fieldset class="grupo-dados">
+                
+
+                <div class="input-group">
+                    <label for="sentarAlcançar">Sentar e Alcançar (Flexibilidade) (cm)</label>
+                    <input type="number" id="sentarAlcançar" step="0.1" placeholder="Ex: 25.5" required>
+                    <span class="feedback-msg" id="msg-sentarAlcançar"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="abdominal">Resistência Abdominal (Repetições)</label>
+                    <input type="number" id="abdominal" step="1" min="0" placeholder="Ex: 30" required>
+                    <span class="feedback-msg" id="msg-abdominal"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="medicineball">Arremesso de Medicineball (metros)</label>
+                    <input type="number" id="medicineball" step="0.01" min="0" placeholder="Ex: 4.50" required>
+                    <span class="feedback-msg" id="msg-medicineball"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="saltoHorizontal">Salto Horizontal (cm)</label>
+                    <input type="number" id="saltoHorizontal" step="0.1" min="0" placeholder="Ex: 150.0" required>
+                    <span class="feedback-msg" id="msg-saltoHorizontal"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="corrida20">Corrida de 20 Metros (segundos)</label>
+                    <input type="number" id="corrida20" step="0.01" min="0" placeholder="Ex: 4.20" required>
+                    <span class="feedback-msg" id="msg-corrida20"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="quadrado">Teste do Quadrado (segundos)</label>
+                    <input type="number" id="quadrado" step="0.01" min="0" placeholder="Ex: 10.50" required>
+                    <span class="feedback-msg" id="msg-quadrado"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="corrida6">Corrida de 6 Minutos (metros)</label>
+                    <input type="number" id="corrida6" step="1" min="0" placeholder="Ex: 1200" required>
+                    <span class="feedback-msg" id="msg-corrida6"></span>
+                </div>
+            </fieldset>
+
+            <div class="actions">
+                <button type="button" id="prevBtn" class="btn-terciario">Voltar</button>
+                <button type="submit" class="btn-primario">Finalizar Avaliação</button>
+            </div>
+        </form>
+
+        <div id="feedback-global" class="feedback-card hidden"></div>
+    </div>
+
+    <script src="scripts/step3.js"></script>
+</body>
+</html>

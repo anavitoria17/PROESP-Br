@@ -1,0 +1,117 @@
+/* style.css */
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* IHM - GESTALT: Espaçamento generoso cria agrupamento claro sem precisar de muitas linhas. */
+.grupo-dados {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* IHM - LEI DE FITTS: Labels e Inputs com altura suficiente para facilitar o clique/toque. */
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer; /* Indica clicável */
+}
+
+input {
+  padding: 12px; /* Aumenta a área de alvo interna */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* IHM - PERCEPÇÃO DE CORES E FEEDBACK: Cores semânticas para foco. */
+input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* Estilos para Feedback de Erro */
+input.erro {
+  border-color: #dc3545;
+  background-color: #fff8f8;
+}
+
+.feedback-msg {
+  font-size: 12px;
+  color: #dc3545;
+  height: 15px; /* Reserva espaço para não pular layout */
+  margin-top: 5px;
+}
+
+/* BOTÕES - Aplicação Pesada de Fitts e Affordance */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
+button {
+  padding: 15px 25px; /* Área de clique grande */
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s; /* Feedback visual suave */
+}
+
+.btn-primario {
+  background-color: #28a745; /* Verde = Prosseguir */
+  color: white;
+  font-weight: bold;
+  /* Tamanho maior para ser o alvo principal */
+  transform: scale(1.05);
+}
+
+.btn-primario:hover {
+  background-color: #218838;
+}
+
+.btn-terciario {
+  background-color: transparent;
+  color: #666;
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+.feedback-card {
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
